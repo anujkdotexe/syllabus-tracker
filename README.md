@@ -50,4 +50,4 @@ A modern, efficient application to track your exam syllabi and study progress.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+All rights reserved. Using or copying this code needs written permission; see the [LICENSE](LICENSE) file.
